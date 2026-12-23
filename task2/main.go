@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/dar-key/golang-assignment-1-task-1/task2/catalog"
+	"github.com/dar-key/ap-assignment-1/task2/catalog"
 )
 
 func add(store catalog.Store, b catalog.Book) {
